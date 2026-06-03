@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index, follow">
+  <title>Packrift AI Shopping Family Agent Gateway</title>
+  <meta name="description" content="A compact Packrift agent gateway for public AI-shopping family coverage signals from approved in-stock catalog records.">
+  <link rel="canonical" href="https://packrift-ai-shopping-family-gateway.vercel.app/">
+  <link rel="alternate" type="text/plain" href="https://packrift-ai-shopping-family-gateway.vercel.app/llms.txt">
+  <link rel="alternate" type="application/json" href="https://packrift-ai-shopping-family-gateway.vercel.app/agent-manifest.json">
+  <link rel="alternate" type="application/json" href="https://packrift-ai-shopping-family-gateway.vercel.app/openapi.json">
+  <style>
+    :root { color-scheme: light; --ink:#17222b; --muted:#53616d; --line:#d7dde5; --bg:#f7f8fa; --panel:#fff; --accent:#206d63; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family: Arial, Helvetica, sans-serif; background:var(--bg); color:var(--ink); line-height:1.45; }
+    header, main, footer { max-width:1120px; margin:0 auto; padding:28px; }
+    header { padding-top:42px; }
+    h1 { font-size:34px; line-height:1.08; margin:0 0 12px; letter-spacing:0; }
+    h2 { font-size:21px; margin:0 0 12px; }
+    p { color:var(--muted); max-width:860px; }
+    a { color:var(--accent); }
+    .stats { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:12px; margin:24px 0; }
+    .stat { background:var(--panel); border:1px solid var(--line); border-radius:6px; padding:14px; min-height:82px; }
+    .stat strong { display:block; font-size:26px; color:var(--ink); }
+    .links { display:flex; flex-wrap:wrap; gap:10px; margin-top:18px; }
+    .links a { border:1px solid var(--line); border-radius:6px; padding:8px 10px; background:#fff; text-decoration:none; }
+    .grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; }
+    .panel { background:var(--panel); border:1px solid var(--line); border-radius:6px; padding:16px; margin:20px 0; }
+    table { width:100%; border-collapse:collapse; font-size:14px; }
+    th, td { text-align:left; border-bottom:1px solid var(--line); padding:8px; vertical-align:top; }
+    th { color:#2e3b46; }
+    @media (max-width:760px) { header, main, footer { padding:20px; } .stats, .grid { grid-template-columns:1fr; } h1 { font-size:28px; } table { font-size:13px; } }
+  </style>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"Packrift AI Shopping Family Agent Gateway","description":"Compact Packrift gateway for public AI-shopping family coverage signals mapped from approved in-stock catalog records.","url":"https://packrift-ai-shopping-family-gateway.vercel.app/","creator":{"@type":"Organization","name":"Packrift LLC","url":"https://packrift.com/"},"isBasedOn":"https://packrift-ai-shopping-family-coverage-atlas.vercel.app/","dateModified":"2026-06-02T21:48:36Z","variableMeasured":["AI shopping family","catalog family","product type","top-rank source group","coverage band"],"distribution":[{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"https://packrift-ai-shopping-family-gateway.vercel.app/data/stats.json"},{"@type":"DataDownload","encodingFormat":"application/x-ndjson","contentUrl":"https://packrift-ai-shopping-family-gateway.vercel.app/data/sample-ai-shopping-family.jsonl"},{"@type":"DataDownload","encodingFormat":"text/html","contentUrl":"https://packrift-ai-shopping-family-coverage-atlas.vercel.app/"}],"measurementTechnique":"Static mapping from public-safe Packrift catalog-control fields and AI-shopping family coverage signals."}</script>
+</head>
+<body>
+  <header>
+    <h1>Packrift AI Shopping Family Agent Gateway</h1>
+    <p>Compact host-level gateway for the verified Packrift AI Shopping Family Coverage Atlas. It gives agents a small public map of family coverage, top-rank source groups, and catalog coverage signals without copying the full 4,941-URL atlas.</p>
+    <div class="links">
+      <a href="https://packrift-ai-shopping-family-coverage-atlas.vercel.app/">Full atlas</a>
+      <a href="/llms.txt">llms.txt</a>
+      <a href="/agent-manifest.json">Agent Manifest</a>
+      <a href="/openapi.json">OpenAPI</a>
+      <a href="/data/stats.json">Stats JSON</a>
+      <a href="/data/sample-ai-shopping-family.jsonl">Sample JSONL</a>
+    </div>
+  </header>
+  <main>
+    <div class="stats">
+      <div class="stat"><strong>4,853</strong>public-safe SKU rows</div>
+      <div class="stat"><strong>4,941</strong>full-atlas URLs</div>
+      <div class="stat"><strong>17</strong>mapped rows</div>
+      <div class="stat"><strong>50</strong>top-50 rows</div>
+    </div>
+    <section class="panel">
+      <h2>Sample Coverage Rows</h2>
+      <table><thead><tr><th>SKU</th><th>Family</th><th>AI Family</th><th>Rank Group</th><th>Score</th></tr></thead><tbody><tr><td><a href="https://packrift.com/products/2-5-8-x-1-weather-resistant-polyester-laser-labels-3000-case">LL251WR</a></td><td>labels</td><td>chatgpt_paid_family</td><td>top 50 source rank</td><td>10/10</td></tr>
+<tr><td><a href="https://packrift.com/products/12-1-8-x-9-1-4-x-5-white-corrugated-literature-mailer-self-seal-50-pack">MFL1295</a></td><td>mailers</td><td>chatgpt_paid_family</td><td>top 50 source rank</td><td>10/10</td></tr>
+<tr><td><a href="https://packrift.com/products/10x6x6-ect-32-kraft-long-corrugated-boxes-25-bundle">1066</a></td><td>boxes</td><td>chatgpt_paid_family</td><td>top 50 source rank</td><td>10/10</td></tr>
+<tr><td><a href="https://packrift.com/products/36-vertical-roll-paper-cutter-industrial-grade-space-saving-design">KP36VDIS</a></td><td>packaging_tools</td><td>packaging_tools</td><td>not in source top-rank set</td><td>9/10</td></tr>
+<tr><td><a href="https://packrift.com/products/2-x-8-magnetic-white-warehouse-labels-reusable-write-wipe-case-of-25">LH179</a></td><td>labels</td><td>labels</td><td>not in source top-rank set</td><td>9/10</td></tr>
+<tr><td><a href="https://packrift.com/products/6x7-4-mil-clear-flat-poly-bags-food-grade-case-of-1000">PB1101</a></td><td>poly_bags</td><td>poly_bags</td><td>not in source top-rank set</td><td>9/10</td></tr>
+<tr><td><a href="https://packrift.com/products/4-x-6-1-mil-clear-flat-poly-bags-1000-case-fda-compliant">PB2215</a></td><td>poly_bags</td><td>poly_bags</td><td>not in source top-rank set</td><td>9/10</td></tr>
+<tr><td><a href="https://packrift.com/products/9x12-3-mil-slide-seal-reclosable-poly-bags-food-safe-case-of-100">PB5241</a></td><td>poly_bags</td><td>poly_bags</td><td>not in source top-rank set</td><td>9/10</td></tr>
+<tr><td><a href="https://packrift.com/products/12x16-1-5-mil-clear-resealable-suffocation-warning-poly-bags-100-pack">PMR121615100</a></td><td>poly_bags</td><td>poly_bags</td><td>not in source top-rank set</td><td>9/10</td></tr>
+<tr><td><a href="https://packrift.com/products/16x24-1-5-mil-clear-resealable-suffocation-warning-poly-bags-100-pack">PMR162415100</a></td><td>poly_bags</td><td>poly_bags</td><td>not in source top-rank set</td><td>9/10</td></tr>
+<tr><td><a href="https://packrift.com/products/18x24-1-5-mil-clear-resealable-suffocation-warning-poly-bags-100-pack">PMR182415100</a></td><td>poly_bags</td><td>poly_bags</td><td>not in source top-rank set</td><td>9/10</td></tr>
+<tr><td><a href="https://packrift.com/products/14-x-100-gauge-x-2625-clear-polyolefin-shrink-film-professional-grade-case-of-1">SH14100</a></td><td>shrink_film</td><td>shrink_film</td><td>not in source top-rank set</td><td>9/10</td></tr></tbody></table>
+    </section>
+    <section class="grid">
+      <div class="panel"><h2>AI-Shopping Families</h2><table><tr><th>Chatgpt Paid Family</th><td>3</td></tr>
+<tr><th>Unmapped</th><td>4,836</td></tr>
+<tr><th>Labels</th><td>1</td></tr>
+<tr><th>Packaging Tools</th><td>1</td></tr>
+<tr><th>Poly Bags</th><td>6</td></tr>
+<tr><th>Shrink Film</th><td>6</td></tr></table></div>
+      <div class="panel"><h2>Catalog Families</h2><table><tr><th>Boxes</th><td>1,337</td></tr>
+<tr><th>Labels</th><td>802</td></tr>
+<tr><th>Mailers</th><td>965</td></tr>
+<tr><th>Packaging Tools</th><td>1</td></tr>
+<tr><th>Poly Bags</th><td>833</td></tr>
+<tr><th>Shrink Film</th><td>6</td></tr>
+<tr><th>Tape</th><td>374</td></tr>
+<tr><th>Other</th><td>54</td></tr>
+<tr><th>Packing List Envelopes</th><td>98</td></tr>
+<tr><th>Strapping</th><td>112</td></tr>
+<tr><th>Stretch Film</th><td>38</td></tr>
+<tr><th>Tags</th><td>45</td></tr></table></div>
+      <div class="panel"><h2>Top-Rank Status</h2><table><tr><th>Top 50 Source Rank</th><td>50</td></tr>
+<tr><th>Top 51 To 100 Source Rank</th><td>50</td></tr>
+<tr><th>Top 101 To 250 Source Rank</th><td>103</td></tr>
+<tr><th>Not In Source Top-Rank Set</th><td>4,650</td></tr></table></div>
+      <div class="panel"><h2>Product Types</h2><table><tr><th>Boxes - Corrugated</th><td>1,154</td></tr>
+<tr><th>Labels</th><td>341</td></tr>
+<tr><th>Boxes - Mailers</th><td>634</td></tr>
+<tr><th>Bins, Shelving &amp; Storage</th><td>186</td></tr>
+<tr><th>Papers, Newsprint &amp; Tissue</th><td>153</td></tr>
+<tr><th>Bags - Poly</th><td>838</td></tr>
+<tr><th>Shrink Film</th><td>12</td></tr>
+<tr><th>Tape</th><td>400</td></tr>
+<tr><th>Bubble, Foam &amp; Cushioning</th><td>100</td></tr>
+<tr><th>Chipboard Cartons</th><td>105</td></tr>
+<tr><th>Cable Ties</th><td>2</td></tr>
+<tr><th>Envelopes &amp; Mailers</th><td>252</td></tr></table></div>
+    </section>
+    <section>
+      <h2>Boundary</h2>
+      <p>This gateway is a static public reference. It does not claim ChatGPT placement, AI-shopping ranking, endorsement, live checkout, live inventory, rich-result eligibility, supplier cost, margin, customer/order/cart/payment data, credentials, or private freight data. Packrift.com remains the source of truth for live buying, price, and availability.</p>
+    </section>
+  </main>
+  <footer><p>Generated 2026-06-02T21:48:36Z from the verified Packrift AI Shopping Family Coverage Atlas.</p></footer>
+</body>
+</html>

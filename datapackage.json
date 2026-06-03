@@ -1,0 +1,18 @@
+{
+  "homepage": "https://packrift-ai-shopping-family-gateway.vercel.app/",
+  "name": "packrift-ai-shopping-family-gateway",
+  "profile": "data-package",
+  "resources": [
+    {
+      "format": "json",
+      "name": "stats",
+      "path": "data/stats.json"
+    },
+    {
+      "format": "jsonl",
+      "name": "sample-ai-shopping-family",
+      "path": "data/sample-ai-shopping-family.jsonl"
+    }
+  ],
+  "title": "Packrift AI Shopping Family Agent Gateway"
+}

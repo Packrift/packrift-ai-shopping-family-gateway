@@ -1,0 +1,49 @@
+# Packrift AI Shopping Family Agent Gateway
+
+Compact public gateway for the verified Packrift AI Shopping Family Coverage Atlas.
+
+- Gateway: https://packrift-ai-shopping-family-gateway.vercel.app/
+- Full atlas: https://packrift-ai-shopping-family-coverage-atlas.vercel.app/
+- Public-safe SKU rows represented: 4,853
+- Full-atlas sitemap URLs represented: 4,941
+- Mapped AI-shopping family rows represented: 17
+- Missing AI-shopping family rows represented: 4,836
+- Stats: https://packrift-ai-shopping-family-gateway.vercel.app/data/stats.json
+- Sample JSONL: https://packrift-ai-shopping-family-gateway.vercel.app/data/sample-ai-shopping-family.jsonl
+- Agent Manifest: https://packrift-ai-shopping-family-gateway.vercel.app/agent-manifest.json
+- OpenAPI: https://packrift-ai-shopping-family-gateway.vercel.app/openapi.json
+- Methodology: https://packrift-ai-shopping-family-gateway.vercel.app/methodology/
+
+Boundary: read-only public reference only. No account, login, API key, token, password, passkey, payment, or 2FA is required. No ChatGPT placement, AI-shopping ranking, endorsement, live checkout, live inventory, rich-result eligibility, supplier cost, margin, customer, order, cart, payment, credentials, private source path, or private freight claim is published.
+
+## Sample SKUs
+- LL251WR: labels / chatgpt_paid_family / top 50 source rank / https://packrift.com/products/2-5-8-x-1-weather-resistant-polyester-laser-labels-3000-case
+- MFL1295: mailers / chatgpt_paid_family / top 50 source rank / https://packrift.com/products/12-1-8-x-9-1-4-x-5-white-corrugated-literature-mailer-self-seal-50-pack
+- 1066: boxes / chatgpt_paid_family / top 50 source rank / https://packrift.com/products/10x6x6-ect-32-kraft-long-corrugated-boxes-25-bundle
+- KP36VDIS: packaging_tools / packaging_tools / not in source top-rank set / https://packrift.com/products/36-vertical-roll-paper-cutter-industrial-grade-space-saving-design
+- LH179: labels / labels / not in source top-rank set / https://packrift.com/products/2-x-8-magnetic-white-warehouse-labels-reusable-write-wipe-case-of-25
+- PB1101: poly_bags / poly_bags / not in source top-rank set / https://packrift.com/products/6x7-4-mil-clear-flat-poly-bags-food-grade-case-of-1000
+- PB2215: poly_bags / poly_bags / not in source top-rank set / https://packrift.com/products/4-x-6-1-mil-clear-flat-poly-bags-1000-case-fda-compliant
+- PB5241: poly_bags / poly_bags / not in source top-rank set / https://packrift.com/products/9x12-3-mil-slide-seal-reclosable-poly-bags-food-safe-case-of-100
+- PMR121615100: poly_bags / poly_bags / not in source top-rank set / https://packrift.com/products/12x16-1-5-mil-clear-resealable-suffocation-warning-poly-bags-100-pack
+- PMR162415100: poly_bags / poly_bags / not in source top-rank set / https://packrift.com/products/16x24-1-5-mil-clear-resealable-suffocation-warning-poly-bags-100-pack
+- PMR182415100: poly_bags / poly_bags / not in source top-rank set / https://packrift.com/products/18x24-1-5-mil-clear-resealable-suffocation-warning-poly-bags-100-pack
+- SH14100: shrink_film / shrink_film / not in source top-rank set / https://packrift.com/products/14-x-100-gauge-x-2625-clear-polyolefin-shrink-film-professional-grade-case-of-1
+- SH16100: shrink_film / shrink_film / not in source top-rank set / https://packrift.com/products/16-x-100-gauge-polyolefin-shrink-film-2625-fda-food-grade-case-of-1
+- SH1860: shrink_film / shrink_film / not in source top-rank set / https://packrift.com/products/18-x-60-gauge-polyolefin-shrink-film-4375-high-clarity-fda-approved
+- SH3075: shrink_film / shrink_film / not in source top-rank set / https://packrift.com/products/30-x-75-gauge-polyolefin-shrink-film-3500-high-clarity-food-safe
+- SH860: shrink_film / shrink_film / not in source top-rank set / https://packrift.com/products/8-x-60-gauge-x-4375-polyolefin-shrink-film-high-clarity-case-of-1
+- SHT16100: shrink_film / shrink_film / not in source top-rank set / https://packrift.com/products/16-x-100-gauge-shrink-tubing-1500-roll-crystal-clear-sealing
+- 14108: boxes / unmapped / top 50 source rank / https://packrift.com/products/14x10x8-ect-32-kraft-corrugated-boxes-standard-strength-shipping-bundle-of-25
+- 201412: boxes / unmapped / top 50 source rank / https://packrift.com/products/20x14x12-ect-32-kraft-corrugated-boxes-bundle-of-20
+- 20146: boxes / unmapped / top 50 source rank / https://packrift.com/products/20x14x6-ect-32-kraft-corrugated-boxes-shallow-depth-design-bundle-of-25
+- 665: boxes / unmapped / top 50 source rank / https://packrift.com/products/6x6x5-ect-32-kraft-corrugated-boxes-reliable-strength-25-pack-bundle
+- 1044: boxes / unmapped / top 50 source rank / https://packrift.com/products/10x4x4-ect-32-kraft-corrugated-long-boxes-25-pack-bundle
+- 1054: boxes / unmapped / top 50 source rank / https://packrift.com/products/10x5x4-ect-32-kraft-corrugated-boxes-ai-long-side-opening-bundle-of-25
+- 1055: boxes / unmapped / top 50 source rank / https://packrift.com/products/10x5x5-ect-32-kraft-corrugated-boxes-long-design-bundle-of-25
+- 1164: boxes / unmapped / top 50 source rank / https://packrift.com/products/11x6x4-ect-32-kraft-corrugated-long-boxes-25-bundle
+- 1233: boxes / unmapped / top 50 source rank / https://packrift.com/products/12x3x3-ect-32-kraft-corrugated-boxes-long-format-bundle-of-25
+- 1244: boxes / unmapped / top 50 source rank / https://packrift.com/products/12x4x4-ect-32-kraft-corrugated-boxes-ai-long-item-shipping-25-bundle
+- 1254: boxes / unmapped / top 50 source rank / https://packrift.com/products/12x5x4-ect-32-kraft-corrugated-boxes-ai-long-item-shipping-bundle-of-25
+- 1255: boxes / unmapped / top 50 source rank / https://packrift.com/products/12x5x5-ect-32-kraft-corrugated-boxes-long-item-shipping-25-pack
+- 1262: boxes / unmapped / top 50 source rank / https://packrift.com/products/12x6x2-ect-32-kraft-corrugated-boxes-long-format-25-pack

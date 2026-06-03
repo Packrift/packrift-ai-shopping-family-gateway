@@ -1,0 +1,20 @@
+{
+  "boundaries": [
+    "Static public catalog-derived reference only.",
+    "No ChatGPT placement, AI-shopping ranking, endorsement, live checkout, real-time inventory, rich-result eligibility, supplier-cost, margin, customer, order, cart, payment, credentials, or private freight claim.",
+    "Verify live facts on Packrift.com before purchase decisions."
+  ],
+  "files": [
+    "/data/stats.json",
+    "/data/sample-ai-shopping-family.jsonl",
+    "/agent-manifest.json",
+    "/openapi.json",
+    "/llms.txt"
+  ],
+  "full_atlas": "https://packrift-ai-shopping-family-coverage-atlas.vercel.app/",
+  "generated_at": "2026-06-02T21:48:36Z",
+  "name": "Packrift AI Shopping Family Agent Gateway",
+  "records": 4853,
+  "sitemap_url_count": 4941,
+  "source_label": "Packrift AI Shopping Family Coverage Atlas"
+}

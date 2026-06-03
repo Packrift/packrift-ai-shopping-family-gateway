@@ -1,0 +1,63 @@
+{
+  "agent_notes": "Read-only public gateway. No account, login, API key, token, password, passkey, payment, or 2FA is required to read the public files. Full SKU pages live at the linked Packrift AI Shopping Family Coverage Atlas. This is not a ChatGPT placement claim, AI-shopping ranking claim, third-party endorsement, live checkout, real-time inventory source, rich-result eligibility claim, supplier-cost disclosure, margin report, customer/order/cart/payment system, private source path, private freight source, or live availability claim.",
+  "authentication": {
+    "instructions": null,
+    "required": false,
+    "type": "none"
+  },
+  "categories": [
+    "commerce",
+    "engineering",
+    "computing"
+  ],
+  "contact": {
+    "email": "farhan@packrift.com",
+    "github": "https://github.com/Packrift",
+    "support_url": "https://packrift.com/pages/contact"
+  },
+  "description": "A compact no-auth Packrift gateway for public AI-shopping family coverage signals mapped to approved in-stock catalog records.",
+  "documentation": "https://packrift-ai-shopping-family-gateway.vercel.app/llms.txt",
+  "endpoints": [
+    {
+      "description": "Fetch AI-shopping family gateway counts and source boundaries.",
+      "method": "GET",
+      "parameters": [],
+      "path": "/data/stats.json",
+      "response_description": "Public JSON stats for coverage bands, AI-shopping families, catalog families, product types, and source asset URLs."
+    },
+    {
+      "description": "Fetch sample public Packrift AI-shopping family coverage rows.",
+      "method": "GET",
+      "parameters": [],
+      "path": "/data/sample-ai-shopping-family.jsonl",
+      "response_description": "Public-safe sample SKUs with family coverage, top-rank status, product URL, and coverage-score fields."
+    },
+    {
+      "description": "Enumerate AI Shopping Family Gateway URLs.",
+      "method": "GET",
+      "parameters": [],
+      "path": "/sitemap.xml",
+      "response_description": "XML sitemap containing crawlable gateway URLs."
+    }
+  ],
+  "homepage": "https://packrift-ai-shopping-family-gateway.vercel.app/",
+  "last_updated": "2026-06-02T21:48:36Z",
+  "name": "Packrift AI Shopping Family Agent Gateway",
+  "pricing": {
+    "free_tier": {
+      "queries_per_day": null,
+      "queries_per_month": null
+    },
+    "model": "free",
+    "paid_tier": null,
+    "support_url": "https://packrift.com/pages/contact"
+  },
+  "primary_category": "reference",
+  "provider": {
+    "name": "Packrift LLC",
+    "url": "https://packrift.com/"
+  },
+  "schema_version": "agentmanifest-0.3",
+  "spec_version": "agentmanifest-0.3",
+  "version": "1.0.0"
+}
